@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Your Scent | GHAYM</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span lang="ar">غيم</span>
+        GHAYM
+        <small>FRAGRANCES</small>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="quiz.html" class="active">Perfume Quiz</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <a href="checkout.html" class="bag">
+        <svg viewBox="0 0 24 24">
+            <path d="M4 8h16l1 14H3L4 8Z M8 8V5a4 4 0 0 1 8 0v3"/>
+        </svg>
+        <span id="cartCount">0</span>
+    </a>
+
+</header>
+
+<main class="container">
+
+    <!-- WELCOME -->
+
+    <section id="welcome" class="welcome">
+
+        <div class="welcome-content">
+
+            <span class="eyebrow">
+                THE GHAYM SCENT EXPERIENCE
+            </span>
+
+            <h1>Find the scent<br>that feels like <em>you.</em></h1>
+
+            <p>
+                Every personality has a fragrance.
+                Discover yours through a few simple choices.
+            </p>
+
+            <button id="startQuiz" class="primary-btn">
+                Discover My Scent →
+            </button>
+
+            <div class="welcome-meta">
+                <span>4 Questions</span>
+                <span>•</span>
+                <span>1 Minute</span>
+                <span>•</span>
+                <span>Personalized Match</span>
+            </div>
+
+        </div>
+
+        <div class="welcome-image">
+            <img src="assets/images/velora.jpg"
+                 alt="GHAYM fragrance">
+        </div>
+
+    </section>
+
+    <!-- QUESTIONS -->
+
+    <section id="quizScreen" class="quiz-card" hidden>
+
+        <div class="quiz-header">
+            <span class="eyebrow">YOUR SCENT JOURNEY</span>
+            <span id="stepLabel"></span>
+        </div>
+
+        <progress id="progress" max="4" value="0"></progress>
+
+        <div class="question-heading">
+
+            <h1 id="question"></h1>
+
+            <p id="questionDescription"></p>
+
+        </div>
+
+        <div id="choices" class="choices"></div>
+
+        <div class="quiz-footer">
+
+            <button id="backBtn" class="outline-btn">
+                ← Back
+            </button>
+
+            <span id="selectionCount"></span>
+
+            <button id="nextBtn" class="primary-btn" disabled>
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- RESULTS -->
+
+    <section id="resultScreen" hidden>
+
+        <div class="result-heading">
+
+            <span class="eyebrow">YOUR PERSONALIZED MATCH</span>
+
+            <h1>Your fragrance wardrobe.</h1>
+
+            <p>
+                Discover the GHAYM fragrances
+                that complement your preferences.
+            </p>
+
+        </div>
+
+        <div id="results" class="results"></div>
+
+        <div class="result-footer">
+
+            <button id="retakeQuiz" class="outline-btn">
+                ↻ Retake Quiz
+            </button>
+
+            <a href="shop.html" class="primary-btn">
+                Explore Collection →
+            </a>
+
+        </div>
+
+    </section>
+
+    <p id="status" role="status"></p>
+
+</main>
+
+<footer>
+    <span lang="ar">غيم</span>
+    <strong>GHAYM</strong>
+    <p>A scent beyond the clouds.</p>
+    <small>© GHAYM Fragrances</small>
+</footer>
+
+<script src="quiz.js"></script>
+
+</body>
+</html>

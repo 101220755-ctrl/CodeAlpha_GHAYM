@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GHAYM | Fragrances</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a class="logo" href="#home">
+                <span lang="ar">غيم</span>
+                GHAYM
+                <small>FRAGRANCES</small>
+            </a>
+
+            <button class="menu-toggle icon-btn"
+                    id="menuToggle"
+                    aria-label="Toggle menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="active">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#quiz">Perfume Quiz</a>
+                <a href="#story">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-icons">
+
+                <button class="icon-btn"
+                        id="searchToggle"
+                        aria-label="Search">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="10.5" cy="10.5" r="6.5"/>
+                        <path d="m16 16 5 5"/>
+                    </svg>
+                </button>
+
+                <button class="icon-btn"
+                        id="accountBtn"
+                        aria-label="Account">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="7" r="4"/>
+                        <path d="M3 21v-2a9 9 0 0 1 18 0v2z"/>
+                    </svg>
+                </button>
+
+                <button class="icon-btn"
+                        id="wishlistToggle"
+                        aria-label="Show wishlist"
+                        aria-pressed="false">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 21 3.8 13a5.5 5.5 0 0 1
+                        8.2-7.3 5.5 5.5 0 0 1 8.2 7.3Z"/>
+                    </svg>
+                </button>
+
+                <button class="icon-btn bag-btn"
+                        id="cartToggle"
+                        aria-label="Open shopping bag">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M4 8h16l1 14H3L4 8Z
+                        M8 8V5a4 4 0 0 1 8 0v3"/>
+                    </svg>
+                    <span id="cartCount">0</span>
+                </button>
+
+            </div>
+
+        </nav>
+
+        <div class="container hero-content">
+
+            <p class="eyebrow">GHAYM FRAGRANCES</p>
+
+            <h1>
+                Some scents take you<br>
+                beyond the clouds.
+            </h1>
+
+            <p class="hero-description">
+                Discover a world of fragrances inspired by the skies.
+            </p>
+
+            <a class="btn" href="shop.html">
+                Discover Your Scent <span>→</span>
+            </a>
+
+        </div>
+
+        <a class="scroll-link" href="#categories">
+            <span class="mouse"></span>
+            SCROLL TO EXPLORE
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- Categories -->
+
+        <section class="container section" id="categories">
+
+            <div class="section-heading centered">
+                <h2>Choose Your Sky</h2>
+                <p class="eyebrow">
+                    Find the fragrance that matches your world
+                </p>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category soft"
+                        data-category="women">
+
+                    <img src="assets/images/soft-sky.jpg"
+                         alt="" data-optional>
+
+                    <span class="category-copy">
+                        <strong>Soft Sky</strong>
+                        <small>FOR HER</small>
+                        <i>→</i>
+                    </span>
+
+                </button>
+
+                <button class="category midnight"
+                        data-category="men">
+
+                    <img src="assets/images/midnight-sky.jpg"
+                         alt="" data-optional>
+
+                    <span class="category-copy">
+                        <strong>Midnight Sky</strong>
+                        <small>FOR HIM</small>
+                        <i>→</i>
+                    </span>
+
+                </button>
+
+                <button class="category golden"
+                        data-category="unisex">
+
+                    <img src="assets/images/golden-sky.jpg"
+                         alt="" data-optional>
+
+                    <span class="category-copy">
+                        <strong>Golden Sky</strong>
+                        <small>UNISEX</small>
+                        <i>→</i>
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Trending Fragrances -->
+
+        <section class="container section" id="shop">
+
+            <div class="shop-heading">
+
+                <div class="section-heading">
+                    <h2>Trending Fragrances</h2>
+                    <p class="eyebrow">
+                        Our most loved scents
+                    </p>
+                </div>
+
+                <button class="text-btn" id="resetFilters">
+                    View all →
+                </button>
+
+            </div>
+
+            <div class="shop-tools">
+
+                <input type="search"
+                       id="searchInput"
+                       placeholder="Search fragrances..."
+                       aria-label="Search fragrances">
+
+                <select id="categoryFilter"
+                        aria-label="Filter fragrances">
+
+                    <option value="all">All fragrances</option>
+                    <option value="women">For Her</option>
+                    <option value="men">For Him</option>
+                    <option value="unisex">Unisex</option>
+
+                </select>
+
+            </div>
+
+            <p id="shopStatus"
+               class="shop-status"
+               aria-live="polite"></p>
+
+            <div class="product-grid" id="productGrid"></div>
+
+        </section>
+
+        <!-- Discover, Gifts & Our Story -->
+
+        <section class="feature-section"
+                 aria-label="Explore GHAYM">
+
+            <div class="container feature-grid">
+
+                <article class="feature" id="quiz">
+
+                    <div class="feature-art quiz-art">
+                        <img src="assets/images/quiz.png"
+                             alt="" data-optional>
+
+                        <span class="art-placeholder"
+                              aria-hidden="true">✧</span>
+                    </div>
+
+                    <h2>Discover Your Scent</h2>
+
+                    <p>
+                        Take our short quiz and find your
+                        perfect fragrance.
+                    </p>
+
+                    <button class="btn" id="quizBtn">
+                        Take the Perfume Quiz →
+                    </button>
+
+                </article>
+
+                <article class="feature" id="gifts">
+
+                    <div class="feature-art gift-art">
+                        <img src="assets/images/gift.png"
+                             alt="" data-optional>
+
+                        <span class="art-placeholder"
+                              aria-hidden="true">♧</span>
+                    </div>
+
+                    <h2>Gift the Scent</h2>
+
+                    <p>
+                        Make every moment unforgettable
+                        with a GHAYM gift.
+                    </p>
+
+                    <button class="btn" id="giftBtn">
+                        Explore Gifts →
+                    </button>
+
+                </article>
+
+                <article class="feature" id="story">
+
+                    <div class="feature-art story-art">
+                        <img src="assets/images/story.png"
+                             alt="" data-optional>
+
+                        <span class="art-placeholder"
+                              aria-hidden="true">☁</span>
+                    </div>
+
+                    <h2>Our Story</h2>
+
+                    <p>
+                        The essence of GHAYM, inspired by
+                        the ever-changing skies.
+                    </p>
+
+                    <button class="btn" id="storyBtn">
+                        Discover Our Story →
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer id="contact">
+
+        <div class="container footer-grid">
+
+            <a class="logo footer-logo" href="#home">
+                <span lang="ar">غيم</span>
+                GHAYM
+                <small>FRAGRANCES</small>
+            </a>
+
+            <div>
+                <h3>Shop</h3>
+
+                <a href="#shop" data-footer-category="all">
+                    All Fragrances
+                </a>
+
+                <a href="#shop" data-footer-category="women">
+                    For Her
+                </a>
+
+                <a href="#shop" data-footer-category="men">
+                    For Him
+                </a>
+
+                <a href="#shop" data-footer-category="unisex">
+                    Unisex
+                </a>
+            </div>
+
+            <div>
+                <h3>About</h3>
+                <a href="#story">Our Story</a>
+                <a href="#quiz">Perfume Quiz</a>
+                <a href="#gifts">Gifts</a>
+            </div>
+
+            <div>
+                <h3>Help</h3>
+
+                <button class="footer-btn" id="helpBtn">
+                    Shipping &amp; Returns
+                </button>
+
+                <a href="#contact">Contact Us</a>
+            </div>
+
+            <div class="newsletter">
+
+                <h3>Join the GHAYM Sky</h3>
+
+                <p>
+                    Discover new fragrances and exclusive offers.
+                </p>
+
+                <form id="newsletterForm">
+
+                    <input type="email"
+                           placeholder="Enter your email"
+                           aria-label="Email address"
+                           required>
+
+                    <button aria-label="Subscribe">→</button>
+
+                </form>
+
+                <p id="newsletterStatus"
+                   aria-live="polite"></p>
+
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © GHAYM Fragrances
+        </p>
+
+    </footer>
+
+    <!-- Modal -->
+
+    <dialog id="modal">
+
+        <div class="dialog-head">
+
+            <h2 id="modalTitle"></h2>
+
+            <button class="close-btn"
+                    data-close="modal"
+                    aria-label="Close">
+                ×
+            </button>
+
+        </div>
+
+        <div id="modalBody"></div>
+
+    </dialog>
+
+    <!-- Shopping Cart -->
+
+    <dialog id="cartDialog" class="cart-dialog">
+
+        <div class="dialog-head">
+
+            <h2>Your Bag</h2>
+
+            <button class="close-btn"
+                    data-close="cartDialog"
+                    aria-label="Close">
+                ×
+            </button>
+
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-bottom">
+
+            <strong>
+                Total: <span id="cartTotal">$0.00</span>
+            </strong>
+
+            <button type="button"
+                    class="btn"
+                    id="checkoutBtn">
+                Proceed to Checkout →
+            </button>
+
+        </div>
+
+    </dialog>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>

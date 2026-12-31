@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | GHAYM Fragrances</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body class="shop-page">
+<header class="shop-hero">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html"><span lang="ar">غيم</span>GHAYM<small>FRAGRANCES</small></a>
+      <button class="menu-toggle icon-btn" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="shop.html" class="active" aria-current="page">Shop</a><a href="index.html#quiz">Perfume Quiz</a><a href="index.html#story">About</a><a href="index.html#contact">Contact</a>
+      </div>
+      <div class="nav-icons">
+        <button class="icon-btn" id="searchToggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
+        <button class="icon-btn" id="accountBtn" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M3 21v-2a9 9 0 0 1 18 0v2z"/></svg></button>
+        <button class="icon-btn" id="wishlistToggle" aria-label="Show wishlist" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 21 3.8 13a5.5 5.5 0 0 1 8.2-7.3 5.5 5.5 0 0 1 8.2 7.3Z"/></svg></button>
+        <button class="icon-btn bag-btn" id="cartToggle" aria-label="Open shopping bag"><svg viewBox="0 0 24 24"><path d="M4 8h16l1 14H3L4 8Z M8 8V5a4 4 0 0 1 8 0v3"/></svg><span id="cartCount">0</span></button>
+      </div>
+    </nav>
+  <div class="shop-intro container">
+    <p class="eyebrow">GHAYM FRAGRANCES</p>
+    <h1>Explore Our Fragrances</h1>
+    <p>A curated collection of unique scents, inspired by the ever-changing skies.</p>
+  </div>
+</header>
+<main class="container catalog" id="catalog">
+  <aside class="filters" aria-label="Product filters">
+    <div class="filter-heading"><h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg> Filter By</h2><button id="clearFilters" class="clear-btn">Reset</button></div>
+    <fieldset><legend>Category</legend>
+      <label><input type="radio" name="category" value="all" checked> All Fragrances</label>
+      <label><input type="radio" name="category" value="women"> For Her</label>
+      <label><input type="radio" name="category" value="men"> For Him</label>
+      <label><input type="radio" name="category" value="unisex"> Unisex</label>
+    </fieldset>
+    <fieldset><legend>Price Range</legend>
+      <label for="priceFilter" class="price-label">Maximum price <output id="priceValue">$120</output></label>
+      <input id="priceFilter" type="range" min="50" max="120" value="120" step="1">
+      <div class="range-labels"><span>$50</span><span>$120</span></div>
+    </fieldset>
+    <fieldset><legend>Scent Type</legend>
+      <label><input type="checkbox" name="scent" value="floral"> Floral</label>
+      <label><input type="checkbox" name="scent" value="woody"> Woody</label>
+      <label><input type="checkbox" name="scent" value="citrus"> Citrus</label>
+      <label><input type="checkbox" name="scent" value="amber"> Amber</label>
+      <label><input type="checkbox" name="scent" value="musk"> Musk</label>
+    </fieldset>
+  </aside>
+  <section class="catalog-results" aria-label="Fragrances">
+    <div class="catalog-toolbar">
+      <h2 id="resultsTitle" aria-live="polite">All Fragrances</h2>
+      <div class="catalog-controls">
+        <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" id="searchInput" placeholder="Search for a fragrance…" aria-label="Search fragrances"></label>
+        <select id="sortFilter" aria-label="Sort fragrances"><option value="default">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name: A–Z</option></select>
+      </div>
+    </div>
+    <div class="category-tabs" aria-label="Categories">
+      <button data-category="all" aria-pressed="true">All</button><button data-category="women" aria-pressed="false">For Her</button><button data-category="men" aria-pressed="false">For Him</button><button data-category="unisex" aria-pressed="false">Unisex</button>
+    </div>
+    <div id="productGrid" class="product-grid"></div>
+    <p class="demo-note">GHAYM concept collection · Product names and prices are for demonstration.</p>
+  </section>
+</main>
+  <footer id="contact"><div class="container footer-grid">
+    <a class="logo footer-logo" href="index.html"><span lang="ar">غيم</span>GHAYM<small>FRAGRANCES</small></a>
+    <div><h3>Shop</h3><a href="shop.html" data-footer-category="all">All Fragrances</a><a href="shop.html" data-footer-category="women">For Her</a><a href="shop.html" data-footer-category="men">For Him</a><a href="shop.html" data-footer-category="unisex">Unisex</a></div>
+    <div><h3>About</h3><a href="index.html#story">Our Story</a><a href="index.html#quiz">Perfume Quiz</a><a href="index.html#gifts">Gifts</a></div>
+    <div><h3>Help</h3><button class="footer-btn" id="helpBtn">Shipping &amp; Returns</button><a href="index.html#contact">Contact Us</a></div>
+    <div class="newsletter"><h3>Join the GHAYM Sky</h3><p>Discover new fragrances and exclusive offers.</p><form id="newsletterForm"><input type="email" placeholder="Enter your email" aria-label="Email address" required><button aria-label="Subscribe">→</button></form><p id="newsletterStatus" aria-live="polite"></p></div>
+  </div><p class="copyright">© GHAYM Fragrances • Demo storefront</p></footer>
+  <dialog id="modal"><div class="dialog-head"><h2 id="modalTitle"></h2><button class="close-btn" data-close="modal" aria-label="Close">×</button></div><div id="modalBody"></div></dialog>
+  <dialog id="cartDialog" class="cart-dialog"><div class="dialog-head"><h2>Your Bag</h2><button class="close-btn" data-close="cartDialog" aria-label="Close">×</button></div><div id="cartItems"></div><div class="cart-bottom"><strong>Total: <span id="cartTotal">$0</span></strong><button class="btn" id="checkoutBtn">Checkout →</button></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="shop.js" defer></script>
+</body>
+</html>

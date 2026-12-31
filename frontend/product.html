@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product | GHAYM</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shop.css">
+    <link rel="stylesheet" href="product.css">
+</head>
+
+<body class="shop-page product-page">
+
+    <header class="shop-hero">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <span lang="ar">غيم</span>
+                GHAYM
+                <small>FRAGRANCES</small>
+            </a>
+
+            <button class="menu-toggle icon-btn"
+                    id="menuToggle"
+                    aria-label="Toggle menu"
+                    aria-expanded="false">☰</button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="index.html#quiz">Perfume Quiz</a>
+                <a href="index.html#story">About</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+
+            <button class="icon-btn bag-btn" id="cartToggle"
+                    aria-label="Open shopping bag">
+                <svg viewBox="0 0 24 24">
+                    <path d="M4 8h16l1 14H3L4 8Z
+                    M8 8V5a4 4 0 0 1 8 0v3"/>
+                </svg>
+                <span id="cartCount">0</span>
+            </button>
+
+        </nav>
+    </header>
+
+    <main class="container product-main">
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> /
+            <a href="shop.html">Shop</a> /
+            <span id="breadcrumbName"></span>
+        </div>
+
+        <section class="product-details" id="productDetails" hidden>
+
+            <div class="detail-image">
+                <img id="productImage" alt="">
+            </div>
+
+            <div class="detail-content">
+
+                <p class="eyebrow">GHAYM COLLECTION</p>
+
+                <h1 id="productName"></h1>
+
+                <p class="product-size">
+                    Eau de Parfum · 100 ml
+                </p>
+
+                <h2 id="productPrice" class="detail-price"></h2>
+
+                <p id="productDescription"
+                   class="detail-description"></p>
+
+                <div class="fragrance-notes">
+                    <h3>Fragrance Notes</h3>
+                    <div id="productNotes"></div>
+                </div>
+
+                <div class="quantity-section">
+                    <h3>Quantity</h3>
+
+                    <div class="quantity-control">
+                        <button id="minus" aria-label="Decrease quantity">−</button>
+                        <span id="quantity">1</span>
+                        <button id="plus" aria-label="Increase quantity">+</button>
+                    </div>
+                </div>
+
+                <button class="btn detail-add-btn" id="addToCart">
+                    Add to Cart
+                </button>
+
+                <a href="shop.html" class="back-shop">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+        </section>
+
+        <p id="productStatus" role="status"></p>
+
+    </main>
+
+    <footer>
+        <p class="detail-footer-logo">غيم | GHAYM</p>
+        <p>A scent beyond the clouds.</p>
+        <p class="copyright">© GHAYM Fragrances · Demo storefront</p>
+    </footer>
+
+    <dialog id="cartDialog" class="cart-dialog">
+        <div class="dialog-head">
+            <h2>Your Bag</h2>
+            <button class="close-btn" id="closeCart"
+                    aria-label="Close bag">×</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+       <div class="cart-bottom">
+
+    <strong>
+        Total: <span id="cartTotal">$0.00</span>
+    </strong>
+
+    <button type="button" class="btn" id="checkoutBtn">
+        Checkout →
+    </button>
+
+    <a href="shop.html" class="back-shop">
+        Continue Shopping
+    </a>
+
+</div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="product.js"></script>
+
+</body>
+</html>

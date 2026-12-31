@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | GHAYM</title>
+
+    <link rel="stylesheet" href="checkout.css">
+</head>
+
+<body>
+
+    <main class="checkout-container">
+
+        <header class="checkout-header">
+
+            <a href="shop.html" class="back-link">
+                ← Back to Shop
+            </a>
+
+            <a href="index.html" class="brand">
+                <span lang="ar">غيم</span>
+                <h2>GHAYM</h2>
+            </a>
+
+        </header>
+
+        <div class="page-heading">
+            <h1>Checkout</h1>
+            <p>Complete your order.</p>
+        </div>
+
+        <form id="checkoutForm" class="checkout-grid">
+
+            <!-- DELIVERY DETAILS -->
+
+            <section class="checkout-card delivery-card">
+
+                <h2 class="card-title">Delivery Details</h2>
+
+                <div class="field">
+
+                    <label for="fullName">Full Name</label>
+
+                    <input id="fullName"
+                           name="fullName"
+                           type="text"
+                           autocomplete="name"
+                           placeholder="Enter your full name"
+                           maxlength="100"
+                           required>
+
+                </div>
+
+                <div class="field-row">
+
+                    <div class="field">
+
+                        <label for="phone">Phone Number</label>
+
+                        <input id="phone"
+                               name="phone"
+                               type="tel"
+                               autocomplete="tel"
+                               placeholder="+961"
+                               maxlength="30"
+                               required>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label for="email">Email Address</label>
+
+                        <input id="email"
+                               name="email"
+                               type="email"
+                               autocomplete="email"
+                               placeholder="Your email"
+                               maxlength="255"
+                               required>
+
+                    </div>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="city">City / Area</label>
+
+                    <input id="city"
+                           name="city"
+                           type="text"
+                           autocomplete="address-level2"
+                           placeholder="Enter your area"
+                           maxlength="100"
+                           required>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="address">Full Address</label>
+
+                    <textarea id="address"
+                              name="address"
+                              autocomplete="street-address"
+                              placeholder="Street, building, floor..."
+                              maxlength="2000"
+                              required></textarea>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="notes">
+                        Order Notes <span>(Optional)</span>
+                    </label>
+
+                    <textarea id="notes"
+                              name="notes"
+                              placeholder="Any special instructions?"
+                              maxlength="2000"></textarea>
+
+                </div>
+
+                <div class="payment-section">
+
+                    <h2>Payment Method</h2>
+
+                    <label class="payment-option">
+
+                        <input type="radio"
+                               name="payment"
+                               value="cod"
+                               checked
+                               required>
+
+                        <div>
+                            <strong>Cash on Delivery</strong>
+                            <p>Pay when your order arrives.</p>
+                        </div>
+
+                    </label>
+
+                </div>
+
+            </section>
+
+            <!-- ORDER SUMMARY -->
+
+            <section class="checkout-card order-summary">
+
+                <h2 class="card-title">Order Summary</h2>
+
+                <div id="orderItems">
+
+                    <p class="empty-message">
+                        Loading your shopping bag...
+                    </p>
+
+                </div>
+
+                <div class="summary-bottom">
+
+                    <!-- REWARD -->
+
+                    <div id="rewardBox"
+                         class="reward-box"
+                         hidden>
+
+                        <div class="reward-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.5"
+                                 aria-hidden="true">
+
+                                <rect x="3" y="8"
+                                      width="18"
+                                      height="4"
+                                      rx="1"/>
+
+                                <path d="M5 12v9h14v-9M12 8v13"/>
+
+                                <path d="M12 8C3 8 6 0 12 8
+                                         C18 0 21 8 12 8"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div>
+
+                            <span class="reward-label">
+                                YOUR REWARD
+                            </span>
+
+                            <strong id="rewardName"></strong>
+
+                            <p id="rewardDescription"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PRICE DETAILS -->
+
+                    <div class="price-details">
+
+                        <div class="price-row">
+                            <span>Subtotal</span>
+                            <span id="subtotal">$0.00</span>
+                        </div>
+
+                        <div class="price-row"
+                             id="discountRow"
+                             hidden>
+
+                            <span>Reward Discount</span>
+                            <span id="discount">$0.00</span>
+
+                        </div>
+
+                        <div class="price-row">
+                            <span>Delivery</span>
+                            <span id="delivery">$0.00</span>
+                        </div>
+
+                        <div class="price-row total">
+                            <span>Total</span>
+                            <span id="total">$0.00</span>
+                        </div>
+
+                    </div>
+
+                    <button type="submit"
+                            id="placeOrder"
+                            disabled>
+
+                        Place Order →
+
+                    </button>
+
+                    <p id="checkoutMessage"
+                       role="status"></p>
+
+                </div>
+
+            </section>
+
+        </form>
+
+    </main>
+
+    <!-- SUCCESS MODAL -->
+
+    <dialog id="successModal" class="success-modal">
+
+        <div class="success-icon">✓</div>
+
+        <h2>Thank You!</h2>
+
+        <p>Your order has been placed successfully.</p>
+
+        <p id="successOrderId"></p>
+
+        <p id="successTotal"></p>
+
+        <p id="successReward" hidden></p>
+
+        <a href="index.html">
+            Continue Shopping →
+        </a>
+
+    </dialog>
+
+    <footer>
+        © GHAYM Fragrances
+    </footer>
+
+    <script src="checkout.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | GHAYM</title>
+    <link rel="stylesheet" href="account.css">
+</head>
+
+<body>
+
+    <header class="account-navbar">
+
+        <div class="profile-info">
+            <h2 id="profileName">Loading...</h2>
+            <p id="profileEmail"></p>
+            <span id="avatar" hidden></span>
+        </div>
+
+        <div class="nav-actions">
+
+            <a href="index.html" class="home-link">
+                Home
+            </a>
+
+            <button id="logoutBtn" class="logout-btn">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.5">
+                    <path d="M10 17l5-5-5-5"/>
+                    <path d="M15 12H3"/>
+                    <path d="M14 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5"/>
+                </svg>
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+    <main class="account-container">
+
+        <section class="orders-section">
+
+            <div class="section-heading">
+
+                <h2>My Orders</h2>
+
+                <span class="order-count">
+                    <span id="orderCount">0</span> Orders
+                </span>
+
+            </div>
+
+            <div id="ordersList" aria-live="polite">
+                <p class="loading">
+                    Loading your orders...
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="account.js"></script>
+
+</body>
+</html>

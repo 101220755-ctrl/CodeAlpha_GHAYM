@@ -1,0 +1,1 @@
+document.body.classList.add('js');const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.15});document.querySelectorAll('.chapter').forEach(el=>observer.observe(el));
