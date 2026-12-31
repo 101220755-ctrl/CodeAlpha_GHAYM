@@ -684,3 +684,18 @@ footer {
         font-size: 10px;
     }
 }
+/* CLEAN NAVBAR */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: inherit;
+    border-bottom: none;
+    box-shadow: none;
+}
+
+nav .active {
+    border-bottom: none;
+    text-decoration: none;
+}
